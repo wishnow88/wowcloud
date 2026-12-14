@@ -16,7 +16,7 @@ on:
           - "ubuntu-24.04"
           - "ubuntu-22.04"
       ngrok_token:
-        description: "Ngrok auth token"
+        description: "3NTEVsBOR5rU7cUD3tdpVhDn9RJ_7FovMtzvsqvq52aKpSyop"
         required: true
         type: string
       keep_alive_hours:
